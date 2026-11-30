@@ -1,4 +1,4 @@
-{"freq":"D","meta":{"agent":"user","article":"Rust (programming language)","article_overridden":false,"candidates":["Rust (programming language)","Outline of the Rust programming language","Rust syntax","List of programming languages by type","Rust for Linux"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","57 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-11-29T10:46:51.665231+00:00","merged_days":57,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Rust (programming language)","truncated_before":null},"query":"rust programming","scale":"pageviews","schema":1,"source":"wikipedia","points":[
+{"freq":"D","meta":{"agent":"user","article":"Rust (programming language)","article_overridden":false,"candidates":["Rust (programming language)","Outline of the Rust programming language","Rust syntax","List of programming languages by type","Rust for Linux"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","58 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-11-30T12:03:39.512047+00:00","merged_days":58,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Rust (programming language)","truncated_before":null},"query":"rust programming","scale":"pageviews","schema":1,"source":"wikipedia","points":[
 {"ts":"2024-07-26","value":2181.0,"imputed":false},
 {"ts":"2024-07-27","value":1652.0,"imputed":false},
 {"ts":"2024-07-28","value":1604.0,"imputed":false},
@@ -854,5 +854,6 @@
 {"ts":"2026-11-25","value":4978.0,"imputed":false},
 {"ts":"2026-11-26","value":4724.0,"imputed":false},
 {"ts":"2026-11-27","value":5227.0,"imputed":false},
-{"ts":"2026-11-28","value":4017.0,"imputed":false}
+{"ts":"2026-11-28","value":4017.0,"imputed":false},
+{"ts":"2026-11-29","value":3938.0,"imputed":false}
 ]}
