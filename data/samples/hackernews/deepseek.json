@@ -1,4 +1,4 @@
-{"freq":"D","meta":{"breadth_days":19,"caveats":["Hacker News counts are stories and comments containing the query words (full-text match), which can include unrelated uses of the words.","62 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-04T03:27:06.009107+00:00","merged_days":62,"partial_rule":"fetched_at","resolved_query":"deepseek","tags":"(story,comment)","truncated_before":null},"query":"deepseek","scale":"count","schema":1,"source":"hackernews","points":[
+{"freq":"D","meta":{"breadth_days":19,"caveats":["Hacker News counts are stories and comments containing the query words (full-text match), which can include unrelated uses of the words.","63 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-05T11:03:16.424337+00:00","merged_days":63,"partial_rule":"fetched_at","resolved_query":"deepseek","tags":"(story,comment)","truncated_before":null},"query":"deepseek","scale":"count","schema":1,"source":"hackernews","points":[
 {"ts":"2026-07-06","value":41.0,"contributors":null,"top_share":null,"raw_count":null},
 {"ts":"2026-07-07","value":42.0,"contributors":null,"top_share":null,"raw_count":null},
 {"ts":"2026-07-08","value":23.0,"contributors":null,"top_share":null,"raw_count":null},
@@ -132,7 +132,7 @@
 {"ts":"2026-11-13","value":29.0,"contributors":null,"top_share":null,"raw_count":null},
 {"ts":"2026-11-14","value":29.0,"contributors":null,"top_share":null,"raw_count":null},
 {"ts":"2026-11-15","value":16.0,"contributors":null,"top_share":null,"raw_count":null},
-{"ts":"2026-11-16","value":31.0,"contributors":30.0,"top_share":0.06451612903225806,"raw_count":31.0},
+{"ts":"2026-11-16","value":31.0,"contributors":null,"top_share":null,"raw_count":null},
 {"ts":"2026-11-17","value":43.0,"contributors":39.0,"top_share":0.06976744186046512,"raw_count":43.0},
 {"ts":"2026-11-18","value":43.0,"contributors":39.0,"top_share":0.06976744186046512,"raw_count":43.0},
 {"ts":"2026-11-19","value":45.0,"contributors":40.0,"top_share":0.08888888888888889,"raw_count":45.0},
@@ -150,5 +150,6 @@
 {"ts":"2026-12-01","value":59.0,"contributors":55.0,"top_share":0.05084745762711865,"raw_count":59.0},
 {"ts":"2026-12-02","value":19.0,"contributors":19.0,"top_share":0.05263157894736842,"raw_count":19.0},
 {"ts":"2026-12-03","value":60.0,"contributors":56.0,"top_share":0.03333333333333333,"raw_count":60.0},
-{"ts":"2026-12-04","value":7.0,"contributors":7.0,"top_share":0.14285714285714285,"raw_count":7.0}
+{"ts":"2026-12-04","value":44.0,"contributors":42.0,"top_share":0.045454545454545456,"raw_count":44.0},
+{"ts":"2026-12-05","value":9.0,"contributors":9.0,"top_share":0.1111111111111111,"raw_count":9.0}
 ]}
