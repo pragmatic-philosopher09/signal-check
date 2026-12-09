@@ -1,4 +1,4 @@
-{"freq":"D","meta":{"agent":"user","article":"Bitcoin","article_overridden":false,"candidates":["Bitcoin","History of bitcoin","Cryptocurrency","Bitcoin Cash"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","66 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-08T13:33:50.911498+00:00","merged_days":66,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Bitcoin","truncated_before":null},"query":"bitcoin","scale":"pageviews","schema":1,"source":"wikipedia","points":[
+{"freq":"D","meta":{"agent":"user","article":"Bitcoin","article_overridden":false,"candidates":["Bitcoin","History of bitcoin","Cryptocurrency","Bitcoin (film)"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","67 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-09T15:14:24.645963+00:00","merged_days":67,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Bitcoin","truncated_before":null},"query":"bitcoin","scale":"pageviews","schema":1,"source":"wikipedia","points":[
 {"ts":"2024-07-26","value":4218.0,"imputed":false},
 {"ts":"2024-07-27","value":7518.0,"imputed":false},
 {"ts":"2024-07-28","value":7300.0,"imputed":false},
@@ -863,5 +863,6 @@
 {"ts":"2026-12-04","value":6006.0,"imputed":false},
 {"ts":"2026-12-05","value":7648.0,"imputed":false},
 {"ts":"2026-12-06","value":5695.0,"imputed":false},
-{"ts":"2026-12-07","value":5428.0,"imputed":false}
+{"ts":"2026-12-07","value":5428.0,"imputed":false},
+{"ts":"2026-12-08","value":4504.0,"imputed":false}
 ]}
