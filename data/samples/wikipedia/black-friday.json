@@ -1,4 +1,4 @@
-{"freq":"D","meta":{"agent":"user","article":"Black Friday (shopping)","article_overridden":true,"candidates":["Black Friday (shopping)","Black Friday etymology hoax","Black Friday (1869)","Black Friday (2021 film)"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","68 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-10T17:07:10.843955+00:00","merged_days":68,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Black Friday (shopping)","truncated_before":null},"query":"black friday","scale":"pageviews","schema":1,"source":"wikipedia","points":[
+{"freq":"D","meta":{"agent":"user","article":"Black Friday (shopping)","article_overridden":true,"candidates":["Black Friday (shopping)","Black Friday etymology hoax","Black Friday (1869)","Black Friday (2021 film)"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","69 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-11T18:33:52.462183+00:00","merged_days":69,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Black Friday (shopping)","truncated_before":null},"query":"black friday","scale":"pageviews","schema":1,"source":"wikipedia","points":[
 {"ts":"2024-07-26","value":641.0,"imputed":false},
 {"ts":"2024-07-27","value":543.0,"imputed":false},
 {"ts":"2024-07-28","value":583.0,"imputed":false},
@@ -865,5 +865,6 @@
 {"ts":"2026-12-06","value":1008.0,"imputed":false},
 {"ts":"2026-12-07","value":1025.0,"imputed":false},
 {"ts":"2026-12-08","value":790.0,"imputed":false},
-{"ts":"2026-12-09","value":734.0,"imputed":false}
+{"ts":"2026-12-09","value":734.0,"imputed":false},
+{"ts":"2026-12-10","value":663.0,"imputed":false}
 ]}
