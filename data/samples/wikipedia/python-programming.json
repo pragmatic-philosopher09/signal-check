@@ -1,4 +1,4 @@
-{"freq":"D","meta":{"agent":"user","article":"Python (programming language)","article_overridden":true,"candidates":["Python (programming language)","Outline of the Python programming language","History of Python","Python syntax and semantics","Mojo (programming language)"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","69 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-11T18:33:26.000542+00:00","merged_days":69,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Python (programming language)","truncated_before":null},"query":"python programming","scale":"pageviews","schema":1,"source":"wikipedia","points":[
+{"freq":"D","meta":{"agent":"user","article":"Python (programming language)","article_overridden":true,"candidates":["Python (programming language)","Outline of the Python programming language","History of Python","Python syntax and semantics","Mojo (programming language)"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","70 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-12T17:09:32.833961+00:00","merged_days":70,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Python (programming language)","truncated_before":null},"query":"python programming","scale":"pageviews","schema":1,"source":"wikipedia","points":[
 {"ts":"2024-07-26","value":4564.0,"imputed":false},
 {"ts":"2024-07-27","value":3618.0,"imputed":false},
 {"ts":"2024-07-28","value":3589.0,"imputed":false},
@@ -866,5 +866,6 @@
 {"ts":"2026-12-07","value":4021.0,"imputed":false},
 {"ts":"2026-12-08","value":4205.0,"imputed":false},
 {"ts":"2026-12-09","value":3486.0,"imputed":false},
-{"ts":"2026-12-10","value":3828.0,"imputed":false}
+{"ts":"2026-12-10","value":3828.0,"imputed":false},
+{"ts":"2026-12-11","value":3884.0,"imputed":false}
 ]}
