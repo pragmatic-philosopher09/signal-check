@@ -1,4 +1,4 @@
-{"freq":"D","meta":{"agent":"user","article":"Claude (AI)","article_overridden":true,"candidates":["Claude (AI)","Anthropic","Claude Mythos","Moonshot AI"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","58 day(s) missing from the Wikimedia response were set to 0 views (the API omits zero-view days) and marked imputed.","79 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-13T16:22:41.045822+00:00","merged_days":79,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Claude (AI)","truncated_before":null},"query":"claude ai","scale":"pageviews","schema":1,"source":"wikipedia","points":[
+{"freq":"D","meta":{"agent":"user","article":"Claude (AI)","article_overridden":true,"candidates":["Claude (AI)","Anthropic","Claude Mythos","Moonshot AI"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","58 day(s) missing from the Wikimedia response were set to 0 views (the API omits zero-view days) and marked imputed.","79 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-14T17:48:39.236180+00:00","merged_days":79,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Claude (AI)","truncated_before":null},"query":"claude ai","scale":"pageviews","schema":1,"source":"wikipedia","points":[
 {"ts":"2024-07-27","value":0.0,"imputed":false},
 {"ts":"2024-07-28","value":0.0,"imputed":true},
 {"ts":"2024-07-29","value":0.0,"imputed":true},
@@ -867,5 +867,6 @@
 {"ts":"2026-12-09","value":6129.0,"imputed":false},
 {"ts":"2026-12-10","value":7309.0,"imputed":false},
 {"ts":"2026-12-11","value":6900.0,"imputed":false},
-{"ts":"2026-12-12","value":4971.0,"imputed":false}
+{"ts":"2026-12-12","value":4971.0,"imputed":false},
+{"ts":"2026-12-13","value":4944.0,"imputed":false}
 ]}
