@@ -1,4 +1,4 @@
-{"freq":"D","meta":{"agent":"user","article":"Perplexity AI","article_overridden":false,"candidates":["Perplexity AI","Comet (browser)","Denis Yarats","Artificial intelligence and copyright","Daniel Gross (businessman)"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","74 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-16T13:38:23.246576+00:00","merged_days":74,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Perplexity AI","truncated_before":null},"query":"perplexity ai","scale":"pageviews","schema":1,"source":"wikipedia","points":[
+{"freq":"D","meta":{"agent":"user","article":"Perplexity AI","article_overridden":false,"candidates":["Perplexity AI","Comet (browser)","Denis Yarats","Artificial intelligence and copyright","Andy Konwinski"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","75 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-17T08:41:34.382448+00:00","merged_days":75,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Perplexity AI","truncated_before":null},"query":"perplexity ai","scale":"pageviews","schema":1,"source":"wikipedia","points":[
 {"ts":"2024-07-26","value":8.0,"imputed":false},
 {"ts":"2024-07-27","value":1.0,"imputed":false},
 {"ts":"2024-07-28","value":4.0,"imputed":false},
@@ -871,5 +871,6 @@
 {"ts":"2026-12-12","value":1272.0,"imputed":false},
 {"ts":"2026-12-13","value":1333.0,"imputed":false},
 {"ts":"2026-12-14","value":1891.0,"imputed":false},
-{"ts":"2026-12-15","value":2153.0,"imputed":false}
+{"ts":"2026-12-15","value":2153.0,"imputed":false},
+{"ts":"2026-12-16","value":1888.0,"imputed":false}
 ]}

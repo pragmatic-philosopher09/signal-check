@@ -1,4 +1,4 @@
-{"freq":"D","meta":{"agent":"user","article":"Taylor Swift","article_overridden":false,"candidates":["Taylor Swift","Taylor Swift (album)","Wedding of Taylor Swift and Travis Kelce","Taylor Swift albums discography","Red (Taylor Swift album)"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","74 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-16T13:39:08.389032+00:00","merged_days":74,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Taylor Swift","truncated_before":null},"query":"taylor swift","scale":"pageviews","schema":1,"source":"wikipedia","points":[
+{"freq":"D","meta":{"agent":"user","article":"Taylor Swift","article_overridden":false,"candidates":["Taylor Swift","Taylor Swift (album)","Wedding of Taylor Swift and Travis Kelce","Red (Taylor Swift album)","Taylor Swift albums discography"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","75 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-17T08:42:13.002023+00:00","merged_days":75,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Taylor Swift","truncated_before":null},"query":"taylor swift","scale":"pageviews","schema":1,"source":"wikipedia","points":[
 {"ts":"2024-07-26","value":27741.0,"imputed":false},
 {"ts":"2024-07-27","value":28230.0,"imputed":false},
 {"ts":"2024-07-28","value":29584.0,"imputed":false},
@@ -871,5 +871,6 @@
 {"ts":"2026-12-12","value":11943.0,"imputed":false},
 {"ts":"2026-12-13","value":25749.0,"imputed":false},
 {"ts":"2026-12-14","value":19983.0,"imputed":false},
-{"ts":"2026-12-15","value":12537.0,"imputed":false}
+{"ts":"2026-12-15","value":12537.0,"imputed":false},
+{"ts":"2026-12-16","value":11337.0,"imputed":false}
 ]}
