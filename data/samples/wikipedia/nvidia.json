@@ -1,4 +1,4 @@
-{"freq":"D","meta":{"agent":"user","article":"Nvidia","article_overridden":false,"candidates":["Nvidia","List of Nvidia graphics processing units","Jensen Huang scandal","GeForce RTX 40 series","Alice Huang (executive)"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","77 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-19T08:17:20.891243+00:00","merged_days":77,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Nvidia","truncated_before":null},"query":"nvidia","scale":"pageviews","schema":1,"source":"wikipedia","points":[
+{"freq":"D","meta":{"agent":"user","article":"Nvidia","article_overridden":false,"candidates":["Nvidia","List of Nvidia graphics processing units","Jensen Huang scandal","GeForce RTX 40 series","Alice Huang (executive)"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","78 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-20T08:33:31.780237+00:00","merged_days":78,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Nvidia","truncated_before":null},"query":"nvidia","scale":"pageviews","schema":1,"source":"wikipedia","points":[
 {"ts":"2024-07-26","value":5891.0,"imputed":false},
 {"ts":"2024-07-27","value":5243.0,"imputed":false},
 {"ts":"2024-07-28","value":4584.0,"imputed":false},
@@ -874,5 +874,6 @@
 {"ts":"2026-12-15","value":5873.0,"imputed":false},
 {"ts":"2026-12-16","value":8801.0,"imputed":false},
 {"ts":"2026-12-17","value":8201.0,"imputed":false},
-{"ts":"2026-12-18","value":5823.0,"imputed":false}
+{"ts":"2026-12-18","value":5823.0,"imputed":false},
+{"ts":"2026-12-19","value":4079.0,"imputed":false}
 ]}
