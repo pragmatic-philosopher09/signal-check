@@ -1,4 +1,4 @@
-{"freq":"D","meta":{"agent":"user","article":"ChatGPT","article_overridden":false,"candidates":["ChatGPT","ChatGPT Atlas","OpenAI","GPT-4","GPT-4o"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","79 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-21T09:20:32.990097+00:00","merged_days":79,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"ChatGPT","truncated_before":null},"query":"chatgpt","scale":"pageviews","schema":1,"source":"wikipedia","points":[
+{"freq":"D","meta":{"agent":"user","article":"ChatGPT","article_overridden":false,"candidates":["ChatGPT","ChatGPT Atlas","OpenAI","Sam Altman","Deaths linked to chatbots"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","80 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-22T09:19:06.092636+00:00","merged_days":80,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"ChatGPT","truncated_before":null},"query":"chatgpt","scale":"pageviews","schema":1,"source":"wikipedia","points":[
 {"ts":"2024-07-26","value":25665.0,"imputed":false},
 {"ts":"2024-07-27","value":21201.0,"imputed":false},
 {"ts":"2024-07-28","value":21225.0,"imputed":false},
@@ -875,5 +875,7 @@
 {"ts":"2026-12-16","value":38641.0,"imputed":false},
 {"ts":"2026-12-17","value":35795.0,"imputed":false},
 {"ts":"2026-12-18","value":27097.0,"imputed":false},
-{"ts":"2026-12-19","value":18958.0,"imputed":false}
+{"ts":"2026-12-19","value":18958.0,"imputed":false},
+{"ts":"2026-12-20","value":20280.0,"imputed":false},
+{"ts":"2026-12-21","value":29397.0,"imputed":false}
 ]}
