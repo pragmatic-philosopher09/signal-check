@@ -1,4 +1,4 @@
-{"freq":"D","meta":{"agent":"user","article":"Bitcoin","article_overridden":false,"candidates":["Bitcoin","History of bitcoin","Bitcoin Cash","Bitcoin protocol","U.S. Strategic Bitcoin Reserve"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","81 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-23T09:06:59.319022+00:00","merged_days":81,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Bitcoin","truncated_before":null},"query":"bitcoin","scale":"pageviews","schema":1,"source":"wikipedia","points":[
+{"freq":"D","meta":{"agent":"user","article":"Bitcoin","article_overridden":false,"candidates":["Bitcoin","History of bitcoin","Bitcoin Cash","Bitcoin protocol","Satoshi Nakamoto"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","82 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-24T09:09:45.813087+00:00","merged_days":82,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Bitcoin","truncated_before":null},"query":"bitcoin","scale":"pageviews","schema":1,"source":"wikipedia","points":[
 {"ts":"2024-07-26","value":4218.0,"imputed":false},
 {"ts":"2024-07-27","value":7518.0,"imputed":false},
 {"ts":"2024-07-28","value":7300.0,"imputed":false},
@@ -878,5 +878,6 @@
 {"ts":"2026-12-19","value":2748.0,"imputed":false},
 {"ts":"2026-12-20","value":2559.0,"imputed":false},
 {"ts":"2026-12-21","value":2684.0,"imputed":false},
-{"ts":"2026-12-22","value":2007.0,"imputed":false}
+{"ts":"2026-12-22","value":2007.0,"imputed":false},
+{"ts":"2026-12-23","value":2350.0,"imputed":false}
 ]}

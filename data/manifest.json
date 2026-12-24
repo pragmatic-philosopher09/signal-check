@@ -1,5 +1,5 @@
 {
- "refreshed_at":"2026-12-23T09:08:59+00:00",
+ "refreshed_at":"2026-12-24T09:11:04+00:00",
  "schema":1,
  "sources":{
   "hackernews":{
@@ -30,13 +30,13 @@
    "query":"bitcoin",
    "sources":{
     "hackernews":{
-     "fetched_at":"2026-12-23T09:06:59.507635+00:00",
-     "points":171,
+     "fetched_at":"2026-12-24T09:09:45.915866+00:00",
+     "points":172,
      "status":"updated"
     },
     "wikipedia":{
-     "fetched_at":"2026-12-23T09:06:59.319022+00:00",
-     "points":880,
+     "fetched_at":"2026-12-24T09:09:45.813087+00:00",
+     "points":881,
      "status":"updated"
     }
    }
@@ -45,8 +45,8 @@
    "query":"black friday",
    "sources":{
     "wikipedia":{
-     "fetched_at":"2026-12-23T09:08:59.200995+00:00",
-     "points":880,
+     "fetched_at":"2026-12-24T09:11:04.551805+00:00",
+     "points":881,
      "status":"updated"
     }
    }
@@ -55,8 +55,8 @@
    "query":"chatgpt",
    "sources":{
     "hackernews":{
-     "fetched_at":"2026-12-23T08:58:34.171415+00:00",
-     "points":171,
+     "fetched_at":"2026-12-24T09:06:18.820973+00:00",
+     "points":172,
      "status":"updated"
     },
     "reddit":{
@@ -64,8 +64,8 @@
      "status":"skipped"
     },
     "wikipedia":{
-     "fetched_at":"2026-12-23T08:58:33.895303+00:00",
-     "points":880,
+     "fetched_at":"2026-12-24T09:06:18.730056+00:00",
+     "points":881,
      "status":"updated"
     }
    }
@@ -74,8 +74,8 @@
    "query":"claude ai",
    "sources":{
     "hackernews":{
-     "fetched_at":"2026-12-23T08:59:38.622224+00:00",
-     "points":171,
+     "fetched_at":"2026-12-24T09:08:39.018203+00:00",
+     "points":172,
      "status":"updated"
     },
     "reddit":{
@@ -83,8 +83,8 @@
      "status":"skipped"
     },
     "wikipedia":{
-     "fetched_at":"2026-12-23T08:59:38.493369+00:00",
-     "points":879,
+     "fetched_at":"2026-12-24T09:08:38.869818+00:00",
+     "points":880,
      "status":"updated"
     }
    }
@@ -93,13 +93,13 @@
    "query":"deepseek",
    "sources":{
     "hackernews":{
-     "fetched_at":"2026-12-23T09:03:51.627078+00:00",
-     "points":171,
+     "fetched_at":"2026-12-24T09:09:25.912452+00:00",
+     "points":172,
      "status":"updated"
     },
     "wikipedia":{
-     "fetched_at":"2026-12-23T09:03:51.431208+00:00",
-     "points":757,
+     "fetched_at":"2026-12-24T09:09:25.814888+00:00",
+     "points":758,
      "status":"updated"
     }
    }
@@ -108,8 +108,8 @@
    "query":"nvidia",
    "sources":{
     "hackernews":{
-     "fetched_at":"2026-12-23T08:59:59.403392+00:00",
-     "points":171,
+     "fetched_at":"2026-12-24T09:09:02.696815+00:00",
+     "points":172,
      "status":"updated"
     },
     "reddit":{
@@ -117,8 +117,8 @@
      "status":"skipped"
     },
     "wikipedia":{
-     "fetched_at":"2026-12-23T08:59:59.255784+00:00",
-     "points":880,
+     "fetched_at":"2026-12-24T09:09:02.537748+00:00",
+     "points":881,
      "status":"updated"
     }
    }
@@ -127,8 +127,8 @@
    "query":"perplexity ai",
    "sources":{
     "hackernews":{
-     "fetched_at":"2026-12-23T08:58:13.423707+00:00",
-     "points":171,
+     "fetched_at":"2026-12-24T09:05:18.267609+00:00",
+     "points":172,
      "status":"updated"
     },
     "reddit":{
@@ -136,8 +136,8 @@
      "status":"skipped"
     },
     "wikipedia":{
-     "fetched_at":"2026-12-23T08:58:13.212630+00:00",
-     "points":880,
+     "fetched_at":"2026-12-24T09:05:18.104864+00:00",
+     "points":881,
      "status":"updated"
     }
    }
@@ -146,13 +146,13 @@
    "query":"python programming",
    "sources":{
     "hackernews":{
-     "fetched_at":"2026-12-23T09:08:11.809408+00:00",
-     "points":171,
+     "fetched_at":"2026-12-24T09:10:20.736652+00:00",
+     "points":172,
      "status":"updated"
     },
     "wikipedia":{
-     "fetched_at":"2026-12-23T09:08:11.671428+00:00",
-     "points":880,
+     "fetched_at":"2026-12-24T09:10:20.598293+00:00",
+     "points":881,
      "status":"updated"
     }
    }
@@ -161,8 +161,8 @@
    "query":"rust programming",
    "sources":{
     "hackernews":{
-     "fetched_at":"2026-12-23T08:59:16.446385+00:00",
-     "points":171,
+     "fetched_at":"2026-12-24T09:08:02.293021+00:00",
+     "points":172,
      "status":"updated"
     },
     "reddit":{
@@ -170,8 +170,8 @@
      "status":"skipped"
     },
     "wikipedia":{
-     "fetched_at":"2026-12-23T08:59:16.313185+00:00",
-     "points":880,
+     "fetched_at":"2026-12-24T09:08:02.203590+00:00",
+     "points":881,
      "status":"updated"
     }
    }
@@ -180,13 +180,13 @@
    "query":"taylor swift",
    "sources":{
     "hackernews":{
-     "fetched_at":"2026-12-23T08:58:54.648102+00:00",
-     "points":171,
+     "fetched_at":"2026-12-24T09:07:10.884937+00:00",
+     "points":172,
      "status":"updated"
     },
     "wikipedia":{
-     "fetched_at":"2026-12-23T08:58:54.501044+00:00",
-     "points":880,
+     "fetched_at":"2026-12-24T09:07:10.777404+00:00",
+     "points":881,
      "status":"updated"
     }
    }
