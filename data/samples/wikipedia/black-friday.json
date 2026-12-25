@@ -1,4 +1,4 @@
-{"freq":"D","meta":{"agent":"user","article":"Black Friday (shopping)","article_overridden":true,"candidates":["Black Friday (shopping)","Black Friday (2004 film)","Friday (Rebecca Black song)","Black Friday (2021 film)"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","82 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-24T09:11:04.551805+00:00","merged_days":82,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Black Friday (shopping)","truncated_before":null},"query":"black friday","scale":"pageviews","schema":1,"source":"wikipedia","points":[
+{"freq":"D","meta":{"agent":"user","article":"Black Friday (shopping)","article_overridden":true,"candidates":["Black Friday (shopping)","Black Friday (2004 film)","Friday (Rebecca Black song)","Friday Black"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","83 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-25T09:21:13.212512+00:00","merged_days":83,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Black Friday (shopping)","truncated_before":null},"query":"black friday","scale":"pageviews","schema":1,"source":"wikipedia","points":[
 {"ts":"2024-07-26","value":641.0,"imputed":false},
 {"ts":"2024-07-27","value":543.0,"imputed":false},
 {"ts":"2024-07-28","value":583.0,"imputed":false},
@@ -879,5 +879,6 @@
 {"ts":"2026-12-20","value":381.0,"imputed":false},
 {"ts":"2026-12-21","value":453.0,"imputed":false},
 {"ts":"2026-12-22","value":449.0,"imputed":false},
-{"ts":"2026-12-23","value":512.0,"imputed":false}
+{"ts":"2026-12-23","value":512.0,"imputed":false},
+{"ts":"2026-12-24","value":655.0,"imputed":false}
 ]}
