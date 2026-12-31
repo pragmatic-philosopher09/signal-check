@@ -1,4 +1,4 @@
-{"freq":"D","meta":{"agent":"user","article":"ChatGPT","article_overridden":false,"candidates":["ChatGPT","ChatGPT Atlas","OpenAI","Artificial intelligence in education","GPT-4"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","88 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-30T09:41:01.132060+00:00","merged_days":88,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"ChatGPT","truncated_before":null},"query":"chatgpt","scale":"pageviews","schema":1,"source":"wikipedia","points":[
+{"freq":"D","meta":{"agent":"user","article":"ChatGPT","article_overridden":false,"candidates":["ChatGPT","ChatGPT Atlas","OpenAI","GPT-4","Artificial intelligence in education"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","89 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2026-12-31T09:41:50.374962+00:00","merged_days":89,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"ChatGPT","truncated_before":null},"query":"chatgpt","scale":"pageviews","schema":1,"source":"wikipedia","points":[
 {"ts":"2024-07-26","value":25665.0,"imputed":false},
 {"ts":"2024-07-27","value":21201.0,"imputed":false},
 {"ts":"2024-07-28","value":21225.0,"imputed":false},
@@ -885,5 +885,6 @@
 {"ts":"2026-12-26","value":23214.0,"imputed":false},
 {"ts":"2026-12-27","value":24152.0,"imputed":false},
 {"ts":"2026-12-28","value":31732.0,"imputed":false},
-{"ts":"2026-12-29","value":30285.0,"imputed":false}
+{"ts":"2026-12-29","value":30285.0,"imputed":false},
+{"ts":"2026-12-30","value":30797.0,"imputed":false}
 ]}
