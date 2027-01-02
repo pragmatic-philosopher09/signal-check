@@ -1,4 +1,4 @@
-{"freq":"D","meta":{"agent":"user","article":"Black Friday (shopping)","article_overridden":true,"candidates":["Black Friday (shopping)","Black Friday (partying)","Black Friday (2004 film)","Black Friday (1978)"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","90 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2027-01-01T10:06:56.366228+00:00","merged_days":90,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Black Friday (shopping)","truncated_before":null},"query":"black friday","scale":"pageviews","schema":1,"source":"wikipedia","points":[
+{"freq":"D","meta":{"agent":"user","article":"Black Friday (shopping)","article_overridden":true,"candidates":["Black Friday (shopping)","Black Friday (partying)","Black Friday (1978)","Black Friday (2004 film)"],"caveats":["Wikipedia pageviews use agent=user, which excludes known bots; unflagged automated traffic can still cause spikes.","Views of redirects to this article are not included.","91 earlier day(s) come from previous daily refreshes of this snapshot."],"fetched_at":"2027-01-02T09:29:33.901047+00:00","merged_days":91,"partial_rule":"fetched_at","project":"en.wikipedia","resolved_query":"Black Friday (shopping)","truncated_before":null},"query":"black friday","scale":"pageviews","schema":1,"source":"wikipedia","points":[
 {"ts":"2024-07-26","value":641.0,"imputed":false},
 {"ts":"2024-07-27","value":543.0,"imputed":false},
 {"ts":"2024-07-28","value":583.0,"imputed":false},
@@ -887,5 +887,6 @@
 {"ts":"2026-12-28","value":352.0,"imputed":false},
 {"ts":"2026-12-29","value":307.0,"imputed":false},
 {"ts":"2026-12-30","value":299.0,"imputed":false},
-{"ts":"2026-12-31","value":327.0,"imputed":false}
+{"ts":"2026-12-31","value":327.0,"imputed":false},
+{"ts":"2027-01-01","value":305.0,"imputed":false}
 ]}
